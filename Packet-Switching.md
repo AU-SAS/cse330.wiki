@@ -31,9 +31,6 @@ While packet switching is dynamic, **circuit switching** is a legacy method most
 
 **Packet switching** is more efficient for data-heavy, "bursty" traffic like web browsing because it doesn't waste bandwidth on idle connections. **Circuit switching** is superior for real-time voice and video where a constant, uninterrupted flow of data is more important than overall network efficiency.
 
-[Understanding Circuit vs Packet Switching](https://www.youtube.com/watch?v=aoZB9vKej9o)
-This video provides a visual breakdown of how data travels differently through dedicated paths versus independent packets.
-
 # Pro Details
 
 ## 1. Historical Context
