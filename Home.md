@@ -15,5 +15,10 @@ Welcome to the CSE330 Computer Network wiki!
   <artifactId>cse330</artifactId>
   <version>1.0.0</version>
 
+  <properties>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
+  </properties>
+
 </project>
 ```
